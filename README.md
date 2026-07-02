@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=NicolasButarbutar&label=Profile%20views&color=00A19B&style=flat-square" alt="NicolasButarbutar" />
-  <img src="https://img.shields.io/badge/Semester-4-C8CCCE?style=flat-square" alt="Semester" />
+  <img src="https://img.shields.io/badge/Semester-5-C8CCCE?style=flat-square" alt="Semester" />
   <img src="https://img.shields.io/badge/IT_DEL-Student-00A19B?style=flat-square" alt="University" />
 </p>
 
