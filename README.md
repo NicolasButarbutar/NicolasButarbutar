@@ -16,7 +16,7 @@
 
 ## Identity, with signal
 
-<img src="assets/identity.svg" width="100%" alt="Profile identity and public GitHub information" />
+<img src="assets/identity.svg" width="100%" alt="Profile identity and automatically refreshed GitHub information" />
 
 I'm **Nicolas J Grace Butarbutar**, also known as **ikkoo**. I study Information Systems at **Institut Teknologi Del** and enjoy exploring how software, data, and networks can support useful solutions.
 
@@ -32,9 +32,9 @@ My current interests are **System Analysis** and **Backend Development**. I'm al
 
 ## Built, shipped, shared
 
-<img src="assets/projects.svg" width="100%" alt="Featured project constellation" />
+<img src="assets/projects.svg" width="100%" alt="Latest public repositories, refreshed automatically" />
 
-A selection of public repositories and coursework:
+A selection of coursework and personal projects:
 
 | Project | What it explores |
 |---|---|
@@ -53,11 +53,9 @@ A selection of public repositories and coursework:
 
 ## Momentum, made visible
 
-<img src="assets/momentum.svg" width="100%" alt="GitHub profile metrics overview" />
+<img src="assets/momentum.svg" width="100%" alt="Automatically refreshed GitHub profile metrics" />
 
-<img src="assets/github-stats.svg" width="100%" alt="Live GitHub profile statistics" />
-
-<sub>These self-hosted visuals refresh automatically every 12 hours after the profile workflow is enabled. Run **Actions → Update GitHub profile visuals → Run workflow** once after uploading the package.</sub>
+<img src="assets/github-stats.svg" width="100%" alt="Automatically refreshed GitHub statistics" />
 
 ---
 
@@ -69,7 +67,7 @@ A selection of public repositories and coursework:
 
 ## The trail behind the work
 
-<img src="assets/activity.svg" width="100%" alt="Public GitHub activity during the last 12 weeks" />
+<img src="assets/activity.svg" width="100%" alt="Recent public GitHub activity" />
 
 <div align="center">
 
@@ -82,3 +80,7 @@ A selection of public repositories and coursework:
 [Build the next chapter with me on GitHub](https://github.com/NicolasButarbutar)
 
 </div>
+
+---
+
+<sub>Profile visuals refresh automatically after pushes to tracked public repositories. See [AUTOMATION-SETUP.md](AUTOMATION-SETUP.md) for the one-time setup.</sub>

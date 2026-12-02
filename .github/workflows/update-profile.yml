@@ -1,12 +1,18 @@
 name: Update GitHub profile visuals
 
 on:
-  workflow_dispatch:
+  repository_dispatch:
+    types: [source_repo_updated]
+  workflow_dispatch: {}
   schedule:
     - cron: "17 */12 * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-github-profile-visuals
+  cancel-in-progress: false
 
 jobs:
   refresh-profile:
@@ -20,18 +26,21 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Refresh statistics and activity visuals
+      - name: Refresh profile visuals from GitHub
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SOURCE_REPOSITORY: ${{ github.event.client_payload.repository }}
+          SOURCE_SHA: ${{ github.event.client_payload.sha }}
+          SOURCE_ACTOR: ${{ github.event.client_payload.actor }}
         run: python scripts/update_profile.py
 
-      - name: Commit updated SVG assets
+      - name: Commit refreshed SVG assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-languages.svg assets/activity.svg
+          git add assets/identity.svg assets/momentum.svg assets/github-stats.svg assets/top-languages.svg assets/projects.svg assets/activity.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh GitHub profile visuals"
+            git commit -m "chore: refresh live GitHub profile visuals"
             git push
           else
             echo "No visual changes to commit."
