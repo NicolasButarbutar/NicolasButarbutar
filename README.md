@@ -1,90 +1,168 @@
-<h1 align="center" style="color: #00A19B;">Hi 👋, I'm Nicolas J Grace Butarbutar</h1>
-<h3 align="center" style="color: #565F64;">Information Systems Student | Tech Enthusiast | Problem Solver</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NicolasButarbutar&label=Profile%20views&color=00A19B&style=flat-square" alt="NicolasButarbutar" />
-  <img src="https://img.shields.io/badge/Semester-5-C8CCCE?style=flat-square" alt="Semester" />
-  <img src="https://img.shields.io/badge/IT_DEL-Student-00A19B?style=flat-square" alt="University" />
+<!--
+  GitHub Profile README — NicolasButarbutar
+  Visual direction: dark cyber / aura
+  Live visual cards are rendered from public GitHub profile data.
+--><div align="center"><img
+    src="https://www.gitskins.com/api/section/hero?username=NicolasButarbutar&amp;theme=cyber&amp;style=aura"
+    alt="NicolasButarbutar — live GitHub profile"
+    width="100%"
+  />
+</div><p align="center">
+<strong>Information Systems Student · Aspiring Backend / Systems
+Engineer</strong> <br /> Building useful things and sharing the work in
+public. <br /><br />
+<a href="https://github.com/NicolasButarbutar">GitHub ·
+@NicolasButarbutar</a>
+</p>Identity, with signal
+<table>
+<tr>
+<td width="58%" valign="top">
+<p>
+I’m <strong>Nicolas J Grace Butarbutar</strong> — also known as
+<code>ikkoo</code> — an Information Systems student at <strong>Institut
+Teknologi Del</strong>.
 </p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00A19B&center=true&vCenter=true&width=435&lines=Transforming+problems+into+code;Aspiring+System+Analyst+%26+Dev;Building+scalable+solutions" alt="Typing SVG" />
-  </a>
+<p>
+I enjoy building web applications and learning how backend systems,
+data, and networks support useful products.
 </p>
-
----
-
-### 🏆 Achievements & Trophies
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=NicolasButarbutar&theme=radical&bg_color=000000&title_color=00A19B&curr_color=C8CCCE&no-bg=true&margin-w=15&column=4" alt="NicolasButarbutar" />
-  </a>
+<p>
+<strong>Current direction:</strong> System analysis, backend
+development, and web engineering. <br /> <strong>Focus:</strong>
+<code>Blade</code> · <code>PHP</code> · <code>Python</code> <br />
+<strong>Also exploring:</strong> Java, SQL, data structures, and network
+security.
 </p>
-
----
-
-### 💫 About Me
-Currently pursuing my degree in **Information Systems** at **Institut Teknologi Del**. I am a tech enthusiast who loves exploring how software and networks bridge the gap between complex data and user-centric solutions.
-
-- 🔭 **Current Focus:** Deepening my knowledge in System Analysis and Backend Development.
-- 🌱 **Learning:** Advanced Data Structures and Network Security.
-- 🎯 **Goal:** Building impactful applications that solve real-world problems.
-
----
-
-### 💻 Tech Stack (Stable Icons)
-
-<p align="center">
-  <img src="https://img.shields.io/badge/java-%23000000.svg?style=for-the-badge&logo=openjdk&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/python-%23000000.svg?style=for-the-badge&logo=python&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/c-%23000000.svg?style=for-the-badge&logo=c&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/c++-%23000000.svg?style=for-the-badge&logo=c%2B%2B&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/postgres-%23000000.svg?style=for-the-badge&logo=postgresql&logoColor=00A19B" />
-  <br>
-  <img src="https://img.shields.io/badge/git-%23000000.svg?style=for-the-badge&logo=git&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-%23000000.svg?style=for-the-badge&logo=visual-studio-code&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/figma-%23000000.svg?style=for-the-badge&logo=figma&logoColor=00A19B" />
-  <img src="https://img.shields.io/badge/linux-%23000000.svg?style=for-the-badge&logo=linux&logoColor=00A19B" />
+<p>
+Thoughtful collaboration, ambitious products, and useful open source.
 </p>
-
----
-
-### 📂 Academic Projects
-<details open>
-  <summary><b>Click to expand projects</b></summary>
-  <br/>
-  <ul>
-    <li><b>💻 OOP Project</b>: Implementation of Java Backend logic and system robustness.</li>
-    <li><b>🎨 The Kit Co.</b>: High-fidelity UI/UX design and business concepts via <b>Figma</b>.</li>
-    <li><b>🗄️ Basis Data</b>: Database schema design and SQL optimization for campus data management.</li>
-  </ul>
-</details>
-
----
-
-### 📊 GitHub Statistics
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NicolasButarbutar&show_icons=true&theme=transparent&title_color=00A19B&icon_color=00A19B&text_color=C8CCCE&bg_color=000000&hide_border=true&border_radius=10" alt="Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasButarbutar&layout=compact&theme=transparent&title_color=00A19B&text_color=C8CCCE&bg_color=000000&hide_border=true&border_radius=10" alt="Languages" />
+</td>
+<td width="42%" valign="middle">
+<img
+        src="https://www.gitskins.com/api/section/stats?username=NicolasButarbutar&amp;theme=cyber&amp;style=aura"
+        alt="Live GitHub statistics"
+        width="100%"
+      />
+</td>
+</tr>
+</table>What moves the work
+<p>
+<strong>Current focus · Ideas taking shape</strong>
 </p>
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<h2>
+01
+</h2>
+<strong>Blade</strong> <br /> <sub>Current focus</sub>
+</td>
+<td width="33%" valign="top">
+<h2>
+02
+</h2>
+<strong>PHP</strong> <br /> <sub>In the build queue</sub>
+</td>
+<td width="33%" valign="top">
+<h2>
+03
+</h2>
+<strong>Python</strong> <br /> <sub>In the build queue</sub>
+</td>
+</tr>
+</table>
 <p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=NicolasButarbutar&theme=transparent&curr_streak_num=00A19B&sideNums=C8CCCE&fire=00A19B&border_radius=10" alt="Streak" />
+<sub>Positioning is useful when the proof is close behind it.</sub>
+</p>Built, shipped, shared
+A selection of coursework and personal projects from my public
+repositories.
+Project constellation
+```mermaid
+flowchart LR
+    N(("IKKOO"))
+    A["UTS Practicum · PPW"]
+    B["SIPUL-DEL · Laravel"]
+    C["Portfolio · PPW Week 2"]
+    D["Portfolio Repository"]
+
+    N --- A
+    N --- B
+    N --- C
+    N --- D
+
+    classDef hub fill:#101827,stroke:#7C93D9,color:#E6EDF3,stroke-width:2px;
+    classDef web fill:#171522,stroke:#E0645A,color:#E6EDF3,stroke-width:1px;
+    class N hub;
+    class A,B,C,D web;
+```
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>
+<a href="https://github.com/NicolasButarbutar/UTS_PRAKTIKUM_PPW_12S24038_NICOLAS-J-GRACE-BUTARBUTAR">
+UTS_PRAKTIKUM_PPW </a> </strong> <br /><br /> <sub>Web Programming and
+Testing practical project.</sub>
+</td>
+<td width="50%" valign="top">
+<strong>
+<a href="https://github.com/NicolasButarbutar/ppw-2026-week5-12S24038">
+SIPUL-DEL · PPW Week 5 </a> </strong> <br /><br /> <sub> Library
+management web application for Institut Teknologi Del, built with
+Laravel, Blade, MVC, Eloquent ORM, and RESTful routing. </sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>
+<a href="https://github.com/NicolasButarbutar/ppw-2026-week2-12S24038">
+Portfolio · PPW Week 2 </a> </strong> <br /><br /> <sub> Professional
+portfolio and interactive web interface project using HTML and CSS.
+</sub>
+</td>
+<td width="50%" valign="top">
+<strong> <a href="https://github.com/NicolasButarbutar/portofolio">
+portofolio </a> </strong> <br /><br /> <sub>A dedicated repository for
+portfolio-related work.</sub>
+</td>
+</tr>
+</table>
+<p align="center">
+<sub>Four repositories · one continuous trail of learning, building, and
+improving.</sub>
+</p>Momentum, made visible
+<p align="center">
+<img
+    src="https://www.gitskins.com/api/section/heatmap?username=NicolasButarbutar&amp;theme=cyber&amp;style=aura"
+    alt="GitHub contribution activity heatmap"
+    width="100%"
+  />
 </p>
-
----
-
-### 🤝 Let's Connect!
 <p align="center">
-  <a href="https://www.linkedin.com/in/nicolasjgracebutarbutar/"><img src="https://img.shields.io/badge/LinkedIn-%23000000?style=for-the-badge&logo=linkedin&logoColor=00A19B" /></a>
-  <a href="mailto:nicolasjgracebutarbutar@gmail.com"><img src="https://img.shields.io/badge/Email-%23000000?style=for-the-badge&logo=gmail&logoColor=00A19B" /></a>
-  <a href="https://www.instagram.com/julianncls_"><img src="https://img.shields.io/badge/Instagram-%23000000?style=for-the-badge&logo=instagram&logoColor=00A19B" /></a>
+<sub>Every day leaves a trace. Keep the signal moving.</sub>
+</p>Make something worth noticing
+<p align="center">
+I like working with people who care about craft, context, and shipping
+the useful version.
 </p>
-
-<p align="center" style="color: #565F64;"><i>"What kind of man doesn't want to improve the world?"</i></p>
-
+<table>
+<tr>
+<td width="65%" valign="middle">
+<sub>OPEN CHANNEL</sub>
+<h3>
+Build the next chapter.
+</h3>
+<strong>GitHub</strong> <br />
+<a href="https://github.com/NicolasButarbutar">@NicolasButarbutar</a>
+</td>
+<td width="35%" align="center" valign="middle">
+<a href="https://github.com/NicolasButarbutar"> <img
+          src="https://github.com/NicolasButarbutar.png"
+          width="112"
+          alt="NicolasButarbutar GitHub avatar"
+        /> </a>
+</td>
+</tr>
+</table>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00A19B&height=100&section=footer" />
+<sub>KEEP THE SIGNAL MOVING · IKKOO</sub>
 </p>
