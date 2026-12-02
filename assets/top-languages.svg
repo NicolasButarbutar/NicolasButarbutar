@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#080c16"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#283249" stroke-width="1" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="398" rx="22" fill="url(#bg)" stroke="#27314a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="306" rx="21" fill="url(#grid)"/>
+<text x="38" y="42" font-family="monospace" font-size="12" letter-spacing="3" fill="#91a0bb">TOP LANGUAGES</text>
+<text x="38" y="72" font-family="monospace" font-size="13" fill="#7f8ba5">Primary language per public repository · repository count, not code-byte share</text>
+
+<rect x="38" y="112" width="1124" height="145" rx="14" fill="#0d1423" stroke="#29344c"/>
+<text x="68" y="160" font-family="sans-serif" font-size="22" font-weight="700" fill="#e7ebf4">Language breakdown will appear here</text>
+<text x="68" y="198" font-family="monospace" font-size="14" fill="#91a0bb">The first scheduled/manual GitHub Actions run will fetch repository languages.</text>
+<text x="68" y="228" font-family="monospace" font-size="12" fill="#d77c82">No external statistics service required.</text>
+<text x="1172" y="382" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text></svg>

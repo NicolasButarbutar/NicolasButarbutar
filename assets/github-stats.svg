@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#080c16"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#283249" stroke-width="1" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="268" rx="22" fill="url(#bg)" stroke="#27314a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="266" rx="21" fill="url(#grid)"/>
+<text x="38" y="42" font-family="monospace" font-size="12" letter-spacing="3" fill="#91a0bb">LIVE GITHUB PROFILE METRICS</text>
+<text x="38" y="72" font-family="monospace" font-size="13" fill="#7f8ba5">Public profile · refreshed automatically by GitHub Actions</text>
+
+<text x="64" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">21</text>
+<text x="64" y="194" font-family="monospace" font-size="12" fill="#91a0bb">PUBLIC REPOSITORIES</text>
+<line x1="64" y1="222" x2="254" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="64" cy="222" r="7" fill="#91b7e9"/>
+
+<text x="349" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">0</text>
+<text x="349" y="194" font-family="monospace" font-size="12" fill="#91a0bb">STARS</text>
+<line x1="349" y1="222" x2="539" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="349" cy="222" r="7" fill="#91b7e9"/>
+
+<text x="634" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">1</text>
+<text x="634" y="194" font-family="monospace" font-size="12" fill="#91a0bb">FOLLOWER</text>
+<line x1="634" y1="222" x2="824" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="634" cy="222" r="7" fill="#91b7e9"/>
+
+<text x="919" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">2</text>
+<text x="919" y="194" font-family="monospace" font-size="12" fill="#91a0bb">FOLLOWING</text>
+<line x1="919" y1="222" x2="1109" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="919" cy="222" r="7" fill="#91b7e9"/>
+<text x="1172" y="252" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text></svg>

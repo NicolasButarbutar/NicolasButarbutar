@@ -16,7 +16,7 @@
 
 ## Identity, with signal
 
-<img src="assets/identity.svg" width="100%" alt="Profile identity and GitHub public statistics" />
+<img src="assets/identity.svg" width="100%" alt="Profile identity and public GitHub information" />
 
 I'm **Nicolas J Grace Butarbutar**, also known as **ikkoo**. I study Information Systems at **Institut Teknologi Del** and enjoy exploring how software, data, and networks can support useful solutions.
 
@@ -53,20 +53,23 @@ A selection of public repositories and coursework:
 
 ## Momentum, made visible
 
-<img src="assets/momentum.svg" width="100%" alt="GitHub profile statistics" />
+<img src="assets/momentum.svg" width="100%" alt="GitHub profile metrics overview" />
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NicolasButarbutar&show_icons=true&hide_border=true&bg_color=080c16&title_color=d77c82&icon_color=91b7e9&text_color=e2e8f0" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasButarbutar&layout=compact&hide_border=true&bg_color=080c16&title_color=d77c82&text_color=e2e8f0" alt="Most used languages" />
-</div>
+<img src="assets/github-stats.svg" width="100%" alt="Live GitHub profile statistics" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolasButarbutar&bg_color=080c16&color=9ba9c4&line=91b7e9&point=d77c82&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</div>
+<sub>These self-hosted visuals refresh automatically every 12 hours after the profile workflow is enabled. Run **Actions → Update GitHub profile visuals → Run workflow** once after uploading the package.</sub>
+
+---
+
+## The languages behind the work
+
+<img src="assets/top-languages.svg" width="100%" alt="Top programming languages across public repositories" />
 
 ---
 
 ## The trail behind the work
+
+<img src="assets/activity.svg" width="100%" alt="Public GitHub activity during the last 12 weeks" />
 
 <div align="center">
 
