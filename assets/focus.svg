@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#283249" stroke-width="1" opacity=".28"/>
+  </pattern>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1020"/>
+    <stop offset="1" stop-color="#080c16"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="328" rx="24" fill="url(#panel)" stroke="#27314a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="326" rx="23" fill="url(#grid)"/>
+
+<text x="44" y="48" font-family="monospace" font-size="12" letter-spacing="3" fill="#8f9bb6">CURRENT FOCUS</text>
+<text x="44" y="96" font-family="monospace" font-size="25" fill="#e6eaf4">Ideas taking shape</text>
+<line x1="44" y1="122" x2="1156" y2="122" stroke="#29344c" stroke-dasharray="8 12"/>
+
+<text x="48" y="184" font-family="monospace" font-size="34" fill="#d77c82">01</text>
+<line x1="48" y1="205" x2="358" y2="205" stroke="#303a51"/>
+<text x="48" y="244" font-family="sans-serif" font-size="20" font-weight="700" fill="#e7ebf4">System Analysis</text>
+<text x="48" y="276" font-family="monospace" font-size="12" fill="#98a5bd">Understanding systems and their requirements</text>
+
+<text x="420" y="184" font-family="monospace" font-size="34" fill="#91b7e9">02</text>
+<line x1="420" y1="205" x2="730" y2="205" stroke="#303a51"/>
+<text x="420" y="244" font-family="sans-serif" font-size="20" font-weight="700" fill="#e7ebf4">Backend Development</text>
+<text x="420" y="276" font-family="monospace" font-size="12" fill="#98a5bd">Building application logic and services</text>
+
+<text x="792" y="184" font-family="monospace" font-size="34" fill="#a9b7d5">03</text>
+<line x1="792" y1="205" x2="1102" y2="205" stroke="#303a51"/>
+<text x="792" y="244" font-family="sans-serif" font-size="20" font-weight="700" fill="#e7ebf4">Data Structures</text>
+<text x="792" y="276" font-family="monospace" font-size="12" fill="#98a5bd">Strengthening core programming foundations</text>
+
+<text x="1172" y="312" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text>
+</svg>

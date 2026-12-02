@@ -1,153 +1,81 @@
 <div align="center">
 
-  <img src="assets/ikkoo-profile.png" width="190" alt="Ikkoo profile character" />
+<img src="assets/hero.gif" width="100%" alt="Ikkoo animated GitHub profile banner" />
 
-  <h1>Hi, I'm Nicolas! <sub>(ikkoo)</sub></h1>
+<br />
 
-  <p>
-    <strong>Information Systems Student</strong>
-    <br />
-    Backend Development · Web Applications · Systems
-  </p>
+**Information Systems Student · System Analysis & Backend Development**
 
-  <p>
-    <a href="https://github.com/NicolasButarbutar">
-      <img src="https://img.shields.io/badge/GitHub-NicolasButarbutar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-    <img src="https://img.shields.io/badge/Focus-Backend%20Development-dc91a1?style=for-the-badge" alt="Backend development focus" />
-    <img src="https://img.shields.io/badge/Learning-Every%20Day-8bbde5?style=for-the-badge" alt="Always learning" />
-  </p>
+*Learning by building. Improving one project at a time.*
 
-  <p><em>Learning by building. Improving one project at a time.</em></p>
+[GitHub](https://github.com/NicolasButarbutar) · [Repositories](https://github.com/NicolasButarbutar?tab=repositories)
 
 </div>
 
 ---
 
-## About Me
+## Identity, with signal
 
-I'm **Nicolas J Grace Butarbutar**, also known as **ikkoo**. I'm an Information Systems student at **Institut Teknologi Del** who enjoys building web applications and exploring how backend systems, data, and networks work together.
+<img src="assets/identity.svg" width="100%" alt="Profile identity and GitHub public statistics" />
 
-I believe the best way to learn is to build something, understand how it works, and keep improving it.
+I'm **Nicolas J Grace Butarbutar**, also known as **ikkoo**. I study Information Systems at **Institut Teknologi Del** and enjoy exploring how software, data, and networks can support useful solutions.
 
-- Currently focusing on **Blade, PHP, and Python**
-- Exploring **Java, SQL, Data Structures, and Network Security**
-- Interested in backend development and practical software engineering
-- Always open to learning, collaborating, and building useful things
+My current interests are **System Analysis** and **Backend Development**. I'm also strengthening my foundations in **Data Structures** and **Network Security**.
 
-## Tech Stack
+---
+
+## What moves the work
+
+<img src="assets/focus.svg" width="100%" alt="Current learning and development focus" />
+
+---
+
+## Built, shipped, shared
+
+<img src="assets/projects.svg" width="100%" alt="Featured project constellation" />
+
+A selection of public repositories and coursework:
+
+| Project | What it explores |
+|---|---|
+| [Perpustakaan-IT-DEL](https://github.com/NicolasButarbutar/Perpustakaan-IT-DEL) | Java CLI library management system using layered architecture and OOP concepts |
+| [uts-2526-pbo-NicolasButarbutar](https://github.com/NicolasButarbutar/uts-2526-pbo-NicolasButarbutar) | Fintech wallet simulator covering accounts, deposits, withdrawals, transfers, and transaction history |
+| [t01-data-types-pbo-2526-ge-NicolasButarbutar](https://github.com/NicolasButarbutar/t01-data-types-pbo-2526-ge-NicolasButarbutar) | Java data types and programming fundamentals coursework |
+| [quiz1-pbo-NicolasButarbutar](https://github.com/NicolasButarbutar/quiz1-pbo-NicolasButarbutar) | Object-oriented programming quiz repository |
 
 <div align="center">
 
-  **Currently Working With**
-
-  <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-
-  **Currently Exploring**
-
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Network%20Security-263B57?style=for-the-badge&logo=linux&logoColor=white" alt="Network Security" />
+[Explore all repositories →](https://github.com/NicolasButarbutar?tab=repositories)
 
 </div>
 
-## Featured Projects
+---
 
-A few projects from my coursework and personal learning journey.
+## Momentum, made visible
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/NicolasButarbutar/ppw-2026-week5-12S24038">SIPUL-DEL · PPW Week 5</a>
-      </h3>
-      <p>
-        A library management web application built with Laravel, Blade, MVC,
-        Eloquent ORM, and RESTful routing.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/NicolasButarbutar/UTS_PRAKTIKUM_PPW_12S24038_NICOLAS-J-GRACE-BUTARBUTAR">UTS Praktikum PPW</a>
-      </h3>
-      <p>
-        A practical coursework project for Web Programming, focused on
-        applying concepts through implementation and testing.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Web%20Development-3776AB?style=flat-square" alt="Web Development" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/NicolasButarbutar/ppw-2026-week2-12S24038">Portfolio · PPW Week 2</a>
-      </h3>
-      <p>
-        A portfolio and web interface project created with HTML and CSS.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/NicolasButarbutar/portofolio">Portfolio Repository</a>
-      </h3>
-      <p>
-        A dedicated space for portfolio-related work and experiments.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Personal%20Project-dc91a1?style=flat-square" alt="Personal project" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-## GitHub Overview
+<img src="assets/momentum.svg" width="100%" alt="GitHub profile statistics" />
 
 <div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=NicolasButarbutar&show_icons=true&hide_border=true&bg_color=0d1117&title_color=dc91a1&icon_color=8bbde5&text_color=c9d1d9"
-    alt="Nicolas's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasButarbutar&layout=compact&hide_border=true&bg_color=0d1117&title_color=dc91a1&text_color=c9d1d9"
-    alt="Most used programming languages"
-  />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NicolasButarbutar&show_icons=true&hide_border=true&bg_color=080c16&title_color=d77c82&icon_color=91b7e9&text_color=e2e8f0" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasButarbutar&layout=compact&hide_border=true&bg_color=080c16&title_color=d77c82&text_color=e2e8f0" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=NicolasButarbutar&hide_border=true&background=0D1117&ring=DC91A1&fire=8BBDE5&currStreakLabel=DC91A1&sideLabels=C9D1D9&dates=8B949E"
-    alt="GitHub contribution streak"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolasButarbutar&bg_color=080c16&color=9ba9c4&line=91b7e9&point=d77c82&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
-## A Little More
+---
+
+## The trail behind the work
 
 <div align="center">
 
-  *Curiosity keeps me learning. Building keeps me moving.*
+<img src="assets/ikkoo-profile.gif" width="220" alt="Animated Ikkoo character" />
 
-  <br />
+*Every commit leaves a trace. Keep the signal moving.*
 
-  <a href="https://github.com/NicolasButarbutar?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-  </a>
+**Thanks for visiting my profile.**
 
-  <br /><br />
-
-  **Thanks for visiting my profile!**
+[Build the next chapter with me on GitHub](https://github.com/NicolasButarbutar)
 
 </div>

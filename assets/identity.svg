@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#283249" stroke-width="1" opacity=".28"/>
+  </pattern>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1020"/>
+    <stop offset="1" stop-color="#080c16"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="268" rx="24" fill="url(#panel)" stroke="#27314a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="266" rx="23" fill="url(#grid)"/>
+
+<text x="44" y="48" font-family="monospace" font-size="12" letter-spacing="3" fill="#8f9bb6">IDENTITY, WITH SIGNAL</text>
+<text x="44" y="104" font-family="sans-serif" font-size="28" font-weight="700" fill="#e7ebf4">Building useful things and sharing the work in public.</text>
+<text x="44" y="145" font-family="sans-serif" font-size="17" fill="#aeb8cb">Information Systems student at Institut Teknologi Del</text>
+<text x="44" y="190" font-family="monospace" font-size="13" fill="#d77c82">FOCUS</text>
+<text x="44" y="222" font-family="monospace" font-size="17" font-weight="700" fill="#91b7e9">System Analysis  /  Backend Development</text>
+<line x1="735" y1="40" x2="735" y2="224" stroke="#303a51"/>
+<text x="780" y="52" font-family="monospace" font-size="12" letter-spacing="2" fill="#8f9bb6">LIVE SIGNAL</text>
+<text x="780" y="100" font-family="monospace" font-size="15" fill="#e4e9f4">21 public repositories</text>
+<text x="780" y="136" font-family="monospace" font-size="15" fill="#e4e9f4">0 stars  ·  1 follower</text>
+<text x="780" y="172" font-family="monospace" font-size="15" fill="#e4e9f4">2 following</text>
+
+<text x="1172" y="252" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="285" viewBox="0 0 1200 285">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#283249" stroke-width="1" opacity=".28"/>
+  </pattern>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1020"/>
+    <stop offset="1" stop-color="#080c16"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="283" rx="24" fill="url(#panel)" stroke="#27314a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="281" rx="23" fill="url(#grid)"/>
+
+<text x="44" y="48" font-family="monospace" font-size="12" letter-spacing="3" fill="#8f9bb6">PROFILE SIGNAL</text>
+<text x="44" y="95" font-family="monospace" font-size="25" fill="#e6eaf4">Momentum, made visible</text>
+<line x1="44" y1="122" x2="1156" y2="122" stroke="#29344c" stroke-dasharray="8 12"/>
+
+<text x="80" y="190" font-family="monospace" font-size="38" font-weight="700" fill="#e7ebf4">21</text>
+<text x="80" y="220" font-family="monospace" font-size="11" fill="#91a0bb">PUBLIC REPOSITORIES</text>
+<line x1="80" y1="246" x2="250" y2="246" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="80" cy="246" r="7" fill="#91b7e9" opacity=".9"/>
+
+<text x="360" y="190" font-family="monospace" font-size="38" font-weight="700" fill="#e7ebf4">0</text>
+<text x="360" y="220" font-family="monospace" font-size="11" fill="#91a0bb">STARS</text>
+<line x1="360" y1="246" x2="530" y2="246" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="360" cy="246" r="7" fill="#91b7e9" opacity=".9"/>
+
+<text x="640" y="190" font-family="monospace" font-size="38" font-weight="700" fill="#e7ebf4">1</text>
+<text x="640" y="220" font-family="monospace" font-size="11" fill="#91a0bb">FOLLOWER</text>
+<line x1="640" y1="246" x2="810" y2="246" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="640" cy="246" r="7" fill="#91b7e9" opacity=".9"/>
+
+<text x="920" y="190" font-family="monospace" font-size="38" font-weight="700" fill="#e7ebf4">2</text>
+<text x="920" y="220" font-family="monospace" font-size="11" fill="#91a0bb">FOLLOWING</text>
+<line x1="920" y1="246" x2="1090" y2="246" stroke="#34415d" stroke-dasharray="5 9"/>
+<circle cx="920" cy="246" r="7" fill="#91b7e9" opacity=".9"/>
+
+<text x="1172" y="267" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text>
+</svg>
