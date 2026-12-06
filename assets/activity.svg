@@ -61,7 +61,7 @@
 <rect x="650" y="121" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-03: 0 public activity units</title></rect>
 <rect x="650" y="146" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-04: 0 public activity units</title></rect>
 <rect x="650" y="171" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-05: 0 public activity units</title></rect>
-<rect x="650" y="196" width="16" height="16" rx="4" fill="#34496f" stroke="#34415d" stroke-width=".5"><title>2026-11-06: 1 public activity units</title></rect>
+<rect x="650" y="196" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-06: 0 public activity units</title></rect>
 <rect x="650" y="221" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-07: 0 public activity units</title></rect>
 <rect x="650" y="246" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-11-08: 0 public activity units</title></rect>
 <rect x="728" y="96" width="16" height="16" rx="4" fill="#5474a9" stroke="#34415d" stroke-width=".5"><title>2026-11-09: 3 public activity units</title></rect>
@@ -92,5 +92,5 @@
 <rect x="962" y="196" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-12-04: 0 public activity units</title></rect>
 <rect x="962" y="221" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-12-05: 0 public activity units</title></rect>
 <rect x="962" y="246" width="16" height="16" rx="4" fill="#202a3d" stroke="#34415d" stroke-width=".5"><title>2026-12-06: 0 public activity units</title></rect>
-<text x="40" y="304" font-family="monospace" font-size="12" fill="#d77c82">16 public activity units · last 12 weeks</text>
+<text x="40" y="304" font-family="monospace" font-size="12" fill="#d77c82">15 public activity units · last 12 weeks</text>
 <text x="1172" y="312" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text></svg>
