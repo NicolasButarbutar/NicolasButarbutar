@@ -15,7 +15,7 @@
 <text x="349" y="194" font-family="monospace" font-size="12" fill="#91a0bb">STARS</text>
 <line x1="349" y1="222" x2="539" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
 <circle cx="349" cy="222" r="7" fill="#91b7e9"/>
-<text x="634" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">1</text>
+<text x="634" y="160" font-family="monospace" font-size="42" font-weight="700" fill="#e7ebf4">2</text>
 <text x="634" y="194" font-family="monospace" font-size="12" fill="#91a0bb">FOLLOWERS</text>
 <line x1="634" y1="222" x2="824" y2="222" stroke="#34415d" stroke-dasharray="5 9"/>
 <circle cx="634" cy="222" r="7" fill="#91b7e9"/>
