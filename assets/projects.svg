@@ -10,22 +10,22 @@
 <path d="M150 220 C300 145 420 285 570 220 S850 155 1050 220" fill="none" stroke="#536a9b" stroke-width="2" stroke-dasharray="6 10" opacity=".8"/>
 <circle cx="150" cy="220" r="40" fill="#111a2c" stroke="#d77c82" stroke-width="2"/>
 <circle cx="150" cy="220" r="29" fill="#d77c82" opacity=".17"/>
-<text x="150" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#d77c82">UPP</text>
-<text x="150" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">UTS_PRAKTIKUM_PPW_12S2...</text>
-<text x="150" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Blade · ★ 0</text>
+<text x="150" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#d77c82">SVC</text>
+<text x="150" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">scylladb-vs-cassandra-...</text>
+<text x="150" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Mixed / N.A. · ★ 0</text>
 <circle cx="450" cy="220" r="40" fill="#111a2c" stroke="#91b7e9" stroke-width="2"/>
 <circle cx="450" cy="220" r="29" fill="#91b7e9" opacity=".17"/>
-<text x="450" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#91b7e9">P2W</text>
-<text x="450" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">ppw-2026-week5-12S24038</text>
+<text x="450" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#91b7e9">UPP</text>
+<text x="450" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">UTS_PRAKTIKUM_PPW_12S2...</text>
 <text x="450" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Blade · ★ 0</text>
 <circle cx="750" cy="220" r="40" fill="#111a2c" stroke="#8b9bd0" stroke-width="2"/>
 <circle cx="750" cy="220" r="29" fill="#8b9bd0" opacity=".17"/>
-<text x="750" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#8b9bd0">SWA</text>
-<text x="750" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">Smart-Warehouse-Agent</text>
-<text x="750" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Python · ★ 0</text>
+<text x="750" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#8b9bd0">P2W</text>
+<text x="750" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">ppw-2026-week5-12S24038</text>
+<text x="750" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Blade · ★ 0</text>
 <circle cx="1050" cy="220" r="40" fill="#111a2c" stroke="#a9b7d5" stroke-width="2"/>
 <circle cx="1050" cy="220" r="29" fill="#a9b7d5" opacity=".17"/>
-<text x="1050" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#a9b7d5">P2W</text>
-<text x="1050" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">ppw-2026-week2-12S24038</text>
-<text x="1050" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">HTML · ★ 0</text>
+<text x="1050" y="226" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#a9b7d5">SWA</text>
+<text x="1050" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e5eaf4">Smart-Warehouse-Agent</text>
+<text x="1050" y="316" text-anchor="middle" font-family="monospace" font-size="11" fill="#8f9bb6">Python · ★ 0</text>
 <text x="1172" y="372" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text></svg>
