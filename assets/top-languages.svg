@@ -10,17 +10,17 @@
 <text x="48" y="122" font-family="sans-serif" font-size="17" font-weight="700" fill="#e7ebf4">Java</text>
 <text x="1150" y="122" text-anchor="end" font-family="monospace" font-size="13" fill="#91a0bb">13 repos</text>
 <rect x="48" y="135" width="1080" height="12" rx="6" fill="#202a3d"/>
-<rect x="48" y="135" width="738" height="12" rx="6" fill="#91b7e9"/>
+<rect x="48" y="135" width="702" height="12" rx="6" fill="#91b7e9"/>
 <text x="48" y="170" font-family="sans-serif" font-size="17" font-weight="700" fill="#e7ebf4">Python</text>
-<text x="1150" y="170" text-anchor="end" font-family="monospace" font-size="13" fill="#91a0bb">3 repos</text>
+<text x="1150" y="170" text-anchor="end" font-family="monospace" font-size="13" fill="#91a0bb">4 repos</text>
 <rect x="48" y="183" width="1080" height="12" rx="6" fill="#202a3d"/>
-<rect x="48" y="183" width="170" height="12" rx="6" fill="#d77c82"/>
+<rect x="48" y="183" width="216" height="12" rx="6" fill="#d77c82"/>
 <text x="48" y="218" font-family="sans-serif" font-size="17" font-weight="700" fill="#e7ebf4">Blade</text>
 <text x="1150" y="218" text-anchor="end" font-family="monospace" font-size="13" fill="#91a0bb">2 repos</text>
 <rect x="48" y="231" width="1080" height="12" rx="6" fill="#202a3d"/>
-<rect x="48" y="231" width="113" height="12" rx="6" fill="#8b9bd0"/>
+<rect x="48" y="231" width="108" height="12" rx="6" fill="#8b9bd0"/>
 <text x="48" y="266" font-family="sans-serif" font-size="17" font-weight="700" fill="#e7ebf4">HTML</text>
 <text x="1150" y="266" text-anchor="end" font-family="monospace" font-size="13" fill="#91a0bb">1 repos</text>
 <rect x="48" y="279" width="1080" height="12" rx="6" fill="#202a3d"/>
-<rect x="48" y="279" width="56" height="12" rx="6" fill="#a9b7d5"/>
+<rect x="48" y="279" width="54" height="12" rx="6" fill="#a9b7d5"/>
 <text x="1172" y="382" text-anchor="end" font-family="monospace" font-size="10" fill="#65718b">IKKOO / PUBLIC PROFILE</text></svg>
