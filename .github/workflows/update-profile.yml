@@ -5,7 +5,7 @@ on:
     types: [source_repo_updated]
   workflow_dispatch: {}
   schedule:
-    - cron: "17 */12 * * *"
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
@@ -24,9 +24,9 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.12"
 
-      - name: Refresh profile visuals from GitHub
+      - name: Refresh profile visuals and README metadata
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_REPOSITORY: ${{ github.event.client_payload.repository }}
@@ -34,14 +34,14 @@ jobs:
           SOURCE_ACTOR: ${{ github.event.client_payload.actor }}
         run: python scripts/update_profile.py
 
-      - name: Commit refreshed SVG assets
+      - name: Commit refreshed portfolio assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/identity.svg assets/momentum.svg assets/github-stats.svg assets/top-languages.svg assets/projects.svg assets/activity.svg
+          git add assets/ data/github-cache.json README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh live GitHub profile visuals"
+            git commit -m "chore: refresh live GitHub portfolio visuals"
             git push
           else
-            echo "No visual changes to commit."
+            echo "No portfolio changes to commit."
           fi

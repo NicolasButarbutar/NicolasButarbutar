@@ -1,0 +1,137 @@
+{
+  "featured": [
+    {
+      "id": "batakgo",
+      "name": "BATAKGO",
+      "category": "Cultural EdTech & Open API",
+      "repo": null,
+      "visibility": "Private / Competition",
+      "status": "Competition Entry (UINIC 8.0 2026)",
+      "accent": "#22D3EE",
+      "summary": "Gamified Batak Toba learning platform & Open Cultural REST API.",
+      "problem": "Preserving Batak Toba language, Surat Batak script, and Dalihan Na Tolu kinship rules in an engaging digital format.",
+      "features": [
+        "Gamified curriculum with Tondi lives, Gordang XP anti-cheat & Web Audio",
+        "Unicode ISO 15924 Surat Batak transliteration & Partuturan kinship engine",
+        "Public Open Cultural API (/api/v1/open/dictionary, /partuturan, /aksara)"
+      ],
+      "stack": ["React 19", "TypeScript", "Laravel 13", "MySQL 8", "Tailwind CSS"],
+      "role": "Full-Stack Architecture & Cultural Engine",
+      "demo_url": null
+    },
+    {
+      "id": "smart-warehouse-agent",
+      "name": "Smart Warehouse Agent",
+      "category": "Agentic AI & Operations",
+      "repo": "NicolasButarbutar/Smart-Warehouse-Agent",
+      "visibility": "Public",
+      "status": "Completed (v1.0)",
+      "accent": "#58A6FF",
+      "summary": "AI warehouse optimization combining graph routing, CSP, RAG & MCP.",
+      "problem": "Reducing manual put-away/picking inefficiencies, shift-scheduling violations, and fragmented SOP lookup.",
+      "features": [
+        "UCS & A* weighted graph routing + CSP staff shift solver",
+        "Hybrid ChromaDB RAG + Gemini ReAct agent via FastMCP (Hit@3 0.952)",
+        "Streaming Gradio dashboard with interactive [n] citations (717 tests, 86% cov)"
+      ],
+      "stack": ["Python", "FastMCP", "ChromaDB", "Gemini", "Gradio"],
+      "role": "Core Developer (Team of 3)",
+      "demo_url": "https://youtu.be/3vQ41E_QIZA"
+    },
+    {
+      "id": "sahabat-toba",
+      "name": "Sahabat Toba AI",
+      "category": "Smart Tourism RAG",
+      "repo": "PosmanSitinjak/sahabat-toba",
+      "visibility": "Public (Collab)",
+      "status": "Deployed",
+      "accent": "#8B5CF6",
+      "summary": "Hybrid RAG tourism assistant for Lake Toba destinations & ferry routes.",
+      "problem": "Centralizing scattered ticket prices, ferry schedules, GPS routes, and Batak cultural etiquette for travelers.",
+      "features": [
+        "Curated 14-sheet official dataset into 346+ structured destinations",
+        "Hybrid Smart RAG with local offline fallback & Google Maps deep links",
+        "Ferry schedule lookup (Ajibata-Tomok/Ambarita) & cultural guidance"
+      ],
+      "stack": ["FastAPI", "Python", "Pydantic", "Gemini", "Vercel"],
+      "role": "Data Engineer & Project Manager",
+      "demo_url": "https://sahabat-toba.vercel.app"
+    },
+    {
+      "id": "umatch",
+      "name": "UMatch",
+      "category": "MSME Commerce & Funding",
+      "repo": "GriseldaHutahaean/UMatch-PPW_2026",
+      "visibility": "Public (Collab)",
+      "status": "Active Development",
+      "accent": "#22D3EE",
+      "summary": "MSME marketplace & equity funding platform with Midtrans Snap.",
+      "problem": "Connecting Indonesian MSMEs with customers and investors through verified payments and structured negotiations.",
+      "features": [
+        "Multi-store checkout with Midtrans Snap webhooks & stock reservation",
+        "UMKM store operations, financial ledger & order state transitions",
+        "Investor-MSME equity negotiation with DB row-level locking"
+      ],
+      "stack": ["Laravel 13", "PHP 8.3", "Midtrans", "MySQL", "Pest"],
+      "role": "Backend & Payment Integration",
+      "demo_url": null
+    },
+    {
+      "id": "siakad-mini",
+      "name": "SIAKAD MINI",
+      "category": "Academic System (CLI)",
+      "repo": "NicolasButarbutar/SIAKAD-MINI",
+      "visibility": "Public",
+      "status": "Completed",
+      "accent": "#58A6FF",
+      "summary": "Layered Java CLI academic system with SQLite JDBC persistence.",
+      "problem": "Managing student records, course registration (KRS), grades, and GPA (IPK) calculation in a modular OOP architecture.",
+      "features": [
+        "Layered model, repository, service & database utility separation",
+        "Student & course CRUD, KRS enrollment & grade management",
+        "Automated KHS transcript & IPK calculation backed by SQLite"
+      ],
+      "stack": ["Java", "SQLite", "JDBC", "SLF4J", "Makefile"],
+      "role": "Solo Developer",
+      "demo_url": null
+    }
+  ],
+  "notable": [
+    {
+      "name": "ScyllaDB vs. Cassandra Benchmark",
+      "repo": "NicolasButarbutar/scylladb-vs-cassandra-benchmark",
+      "category": "Database Engineering",
+      "stack": ["Python", "ScyllaDB 6.2", "Cassandra 4.1", "Docker"],
+      "summary": "100k-record AI metadata & vector storage benchmark; ScyllaDB achieved 2.48x–3.37x higher throughput."
+    },
+    {
+      "name": "RINTIS",
+      "repo": "mrizalbasri/Rintis",
+      "category": "Agentic AI (Tech League 2026)",
+      "stack": ["Next.js 16", "TypeScript", "FastAPI", "LangGraph", "PostgreSQL"],
+      "summary": "Human-in-the-loop menu pricing assistant that simulates margin impact before owner approval.",
+      "demo_url": "https://rintis-seven.vercel.app"
+    },
+    {
+      "name": "HospitalSystem",
+      "repo": "NicolasButarbutar/HospitalSystem",
+      "category": "OOP & Data Mapper ORM",
+      "stack": ["Java", "SQLite", "JDBC", "Data Mapper"],
+      "summary": "Console hospital & appointment manager implementing inheritance, JCF, and Data Mapper ORM."
+    },
+    {
+      "name": "Perpustakaan-IT-DEL",
+      "repo": "NicolasButarbutar/Perpustakaan-IT-DEL",
+      "category": "OOP Architecture",
+      "stack": ["Java", "OOP", "CLI"],
+      "summary": "Campus library CLI system demonstrating 13 core OOP concepts with layered architecture."
+    },
+    {
+      "name": "NexusPlay Top-Up",
+      "repo": "JoiceNapitupulu/nexusplay-topup",
+      "category": "System Security",
+      "stack": ["Python", "Flask", "SQLite3", "Tailwind CSS"],
+      "summary": "Digital game top-up simulation built for System Security Build–Break–Fix exercises."
+    }
+  ]
+}

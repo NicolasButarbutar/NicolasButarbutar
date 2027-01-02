@@ -1,0 +1,48 @@
+{
+  "username": "NicolasButarbutar",
+  "display_name": "Nicolas J Grace Butarbutar",
+  "handle": "ikkoo",
+  "title": "Information Systems Student · System Analysis & Backend Engineering",
+  "tagline": "Designing structured systems, reliable backends, and practical AI workflows.",
+  "education": {
+    "institution": "Institut Teknologi Del",
+    "program": "B.Sc. in Information Systems",
+    "location": "Medan & Laguboti, Indonesia"
+  },
+  "contact": {
+    "email": "nicolasjgracebutarbutar@gmail.com",
+    "github": "https://github.com/NicolasButarbutar"
+  },
+  "focus_areas": [
+    "System Analysis & Architecture",
+    "Backend & REST API Engineering",
+    "Database Design & Benchmarking",
+    "Applied AI, RAG & Tool Orchestration"
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["Python", "Java", "PHP", "TypeScript", "SQL", "JavaScript"]
+    },
+    {
+      "category": "Backend Development",
+      "items": ["Laravel 13", "FastAPI", "Flask", "REST APIs", "JDBC", "Midtrans Snap"]
+    },
+    {
+      "category": "Frontend Development",
+      "items": ["React 19", "Next.js", "Tailwind CSS", "Vite", "Blade", "HTML/CSS"]
+    },
+    {
+      "category": "Database & Data Management",
+      "items": ["MySQL", "SQLite", "PostgreSQL", "ScyllaDB", "Apache Cassandra", "ChromaDB"]
+    },
+    {
+      "category": "AI & Automation",
+      "items": ["Google Gemini", "LangGraph", "FastMCP", "RAG Pipelines", "Graph Search (UCS/A*)", "CSP"]
+    },
+    {
+      "category": "DevOps & Tooling",
+      "items": ["Docker Compose", "GitHub Actions", "uv", "Git", "pytest", "PHPUnit / Pest"]
+    }
+  ]
+}
